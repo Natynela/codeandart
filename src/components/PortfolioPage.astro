@@ -51,15 +51,25 @@ const localizedEducation = education.map((item) => ({
       </div>
 
       <div class="hero-visual" role="img" aria-label={t.hero.visualLabel}>
-        <div class="hero-grid"></div>
-        <span class="visual-caption caption-top">{t.hero.visualTop}</span>
-        <div class="visual-orbit orbit-outer"></div>
-        <div class="visual-orbit orbit-inner"></div>
-        <div class="visual-disc"><span>{t.hero.make}<br />{t.hero.it}<br /><em>{t.hero.matter}</em></span></div>
-        <span class="visual-spark spark-one" aria-hidden="true">✳</span>
-        <span class="visual-spark spark-two" aria-hidden="true">✳</span>
-        <span class="visual-caption caption-bottom">{t.hero.visualBottom}</span>
-        <span class="visual-stamp">{t.hero.stampTop}<br />{t.hero.stampBottom}</span>
+        <svg class="paint-composition" viewBox="0 0 500 540" aria-hidden="true">
+          <defs>
+            <linearGradient id="paint-gradient" x1="0.12" y1="0.1" x2="0.88" y2="0.9">
+              <stop offset="0" stop-color="#548f84" />
+              <stop offset="1" stop-color="#2f706c" />
+            </linearGradient>
+          </defs>
+          <path
+            class="paint-form"
+            d="M82 352c30-43 49-93 83-143 37-54 78-95 125-108 47-12 94 7 125 36-51-17-89-5-124 19-44 30-73 77-105 126-28 43-54 79-82 89-12 4-23-3-22-19Z"
+          />
+          <path
+            class="paint-accent"
+            d="M204 111c35 11 69 29 99 53"
+          />
+        </svg>
+        <div class="code-inscription" aria-hidden="true">
+          <code><b>&lt;code&gt;</b> <i>+</i> <em>&lt;art&gt;</em></code>
+        </div>
       </div>
       <a class="scroll-cue" href="#projects"><span></span>{t.hero.scroll}</a>
     </section>
