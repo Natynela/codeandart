@@ -144,7 +144,7 @@ const localizedEducation = education.map((item) => ({
         <div class="education-list">
           {localizedEducation.map((item, index) => (
             <article class="education-item">
-              <span class="education-number">{String(index + 1).padStart(2, "0")}</span>
+              <span class="education-number">{String(education.length - index).padStart(2, "0")}</span>
               <div>
                 <h3>{item.qualification}</h3>
                 {item.institution && <p>{item.institution}</p>}
