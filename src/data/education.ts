@@ -1,7 +1,7 @@
 export interface Education {
   key:
     | "mastersPhysicsTechnology"
-    | "bachelorComputerScience"
+    | "bachelorPhysics"
     | "aecTransactionalWebDevelopment"
     | "certificateAppliedComputerScience"
     | "dessEcommerce";
@@ -10,20 +10,20 @@ export interface Education {
 
 export const education: Education[] = [
   {
-    key: "bachelorComputerScience",
-    institution: "",
+    key: "bachelorPhysics",
+    institution: "Moldova",
   },
   {
     key: "mastersPhysicsTechnology",
-    institution: "",
+    institution: "Moldova",
   },
   {
     key: "aecTransactionalWebDevelopment",
-    institution: "",
+    institution: "Collège Ahuntsic",
   },
   {
     key: "certificateAppliedComputerScience",
-    institution: "",
+    institution: "Université de Montréal",
   },
   {
     key: "dessEcommerce",

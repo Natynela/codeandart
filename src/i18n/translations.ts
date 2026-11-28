@@ -88,10 +88,17 @@ export const translations = {
       accent: "& training.",
       qualifications: {
         mastersPhysicsTechnology: "Master’s in Physics and Technology",
-        bachelorComputerScience: "Bachelor’s Degree in Computer Science",
+        bachelorPhysics: "Bachelor’s Degree in Physics",
         aecTransactionalWebDevelopment: "AEC in Transactional Website Development",
         certificateAppliedComputerScience: "Certificate in Applied Computer Science",
         dessEcommerce: "D.E.S.S. in E-commerce",
+      },
+      institutions: {
+        mastersPhysicsTechnology: "Moldova",
+        bachelorPhysics: "Moldova",
+        aecTransactionalWebDevelopment: "Collège Ahuntsic, Montréal",
+        certificateAppliedComputerScience: "Université de Montréal",
+        dessEcommerce: "HEC Montréal",
       },
     },
     qualities: {
@@ -224,10 +231,17 @@ export const translations = {
       accent: "et perfectionnement.",
       qualifications: {
         mastersPhysicsTechnology: "Maîtrise en physique et technologie",
-        bachelorComputerScience: "Baccalauréat en informatique",
+        bachelorPhysics: "Baccalauréat en physique",
         aecTransactionalWebDevelopment: "AEC en développement de sites Web transactionnels",
         certificateAppliedComputerScience: "Certificat en informatique appliquée",
         dessEcommerce: "D.E.S.S. en commerce électronique",
+      },
+      institutions: {
+        mastersPhysicsTechnology: "Moldavie",
+        bachelorPhysics: "Moldavie",
+        aecTransactionalWebDevelopment: "Collège Ahuntsic, Montréal",
+        certificateAppliedComputerScience: "Université de Montréal",
+        dessEcommerce: "HEC Montréal",
       },
     },
     qualities: {
@@ -360,10 +374,17 @@ export const translations = {
       accent: "și formare.",
       qualifications: {
         mastersPhysicsTechnology: "Master în fizică și tehnologie",
-        bachelorComputerScience: "Licență în informatică",
+        bachelorPhysics: "Licență în fizică",
         aecTransactionalWebDevelopment: "AEC în dezvoltarea site-urilor web tranzacționale",
         certificateAppliedComputerScience: "Certificat în informatică aplicată",
         dessEcommerce: "D.E.S.S. în comerț electronic",
+      },
+      institutions: {
+        mastersPhysicsTechnology: "Moldova",
+        bachelorPhysics: "Moldova",
+        aecTransactionalWebDevelopment: "Collège Ahuntsic, Montréal",
+        certificateAppliedComputerScience: "Université de Montréal",
+        dessEcommerce: "HEC Montréal",
       },
     },
     qualities: {
