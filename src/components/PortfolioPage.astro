@@ -59,6 +59,10 @@ const localizedEducation = education.map((item) => ({
             </linearGradient>
           </defs>
           <path
+            class="paint-guide"
+            d="M92 393c80-141 149-257 302-279"
+          />
+          <path
             class="paint-form"
             d="M82 352c30-43 49-93 83-143 37-54 78-95 125-108 47-12 94 7 125 36-51-17-89-5-124 19-44 30-73 77-105 126-28 43-54 79-82 89-12 4-23-3-22-19Z"
           />
@@ -66,7 +70,17 @@ const localizedEducation = education.map((item) => ({
             class="paint-accent"
             d="M204 111c35 11 69 29 99 53"
           />
+          <path
+            class="paint-detail"
+            d="M153 286c27 20 57 27 88 22m90-135c18 3 35 10 51 20"
+          />
+          <circle class="paint-speck paint-speck-coral" cx="373" cy="112" r="5" />
+          <circle class="paint-speck paint-speck-ochre" cx="123" cy="168" r="3" />
+          <circle class="paint-speck paint-speck-blue" cx="337" cy="338" r="4" />
         </svg>
+        <div class="paint-swatches" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
         <div class="code-inscription" aria-hidden="true">
           <code><b>&lt;code&gt;</b> <i>+</i> <em>&lt;art&gt;</em></code>
         </div>

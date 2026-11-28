@@ -349,12 +349,62 @@ h3 {
   opacity: 0.94;
 }
 
+.paint-guide {
+  fill: none;
+  stroke: #718b8b;
+  stroke-width: 1.2px;
+  opacity: 0.48;
+}
+
 .paint-accent {
   fill: none;
   stroke: #c58a70;
   stroke-linecap: round;
-  stroke-width: 7px;
+  stroke-width: 6px;
   opacity: 0.88;
+}
+
+.paint-detail {
+  fill: none;
+  stroke: #f0e5d5;
+  stroke-linecap: round;
+  stroke-width: 2px;
+  opacity: 0.72;
+}
+
+.paint-speck-coral {
+  fill: #c58a70;
+}
+
+.paint-speck-ochre {
+  fill: #cba35f;
+}
+
+.paint-speck-blue {
+  fill: #526e87;
+}
+
+.paint-swatches {
+  position: absolute;
+  bottom: 12%;
+  left: 9%;
+  display: flex;
+  gap: 5px;
+}
+
+.paint-swatches span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #397c78;
+}
+
+.paint-swatches span:nth-child(2) {
+  background: #c58a70;
+}
+
+.paint-swatches span:nth-child(3) {
+  background: #cba35f;
 }
 
 .code-inscription {
